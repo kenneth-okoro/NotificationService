@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductApi", "ProductApi\Pr
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmailNotificationService", "EmailNotificationService\EmailNotificationService.csproj", "{D37B6E53-D2BD-4B8E-9582-50825B6F4C58}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NotificationService.Shared", "NotificationService.Shared\NotificationService.Shared.csproj", "{1F02BDD9-A103-43F6-A173-1FD0EE19C983}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +29,10 @@ Global
 		{D37B6E53-D2BD-4B8E-9582-50825B6F4C58}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D37B6E53-D2BD-4B8E-9582-50825B6F4C58}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D37B6E53-D2BD-4B8E-9582-50825B6F4C58}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1F02BDD9-A103-43F6-A173-1FD0EE19C983}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F02BDD9-A103-43F6-A173-1FD0EE19C983}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F02BDD9-A103-43F6-A173-1FD0EE19C983}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F02BDD9-A103-43F6-A173-1FD0EE19C983}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
